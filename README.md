@@ -47,12 +47,12 @@ Total: **29,474** lines of code across **195** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 7 | 33 | 4 | 0 | 0 | 40 |
-| last60d | 2026-09-29 | 13 | 56 | 5 | 0 | 0 | 97 |
-| 90d | 2026-08-30 | 18 | 61 | 5 | 0 | 0 | 103 |
-| last180d | 2026-06-01 | 34 | 75 | 5 | 3 | 1 | 127 |
-| 360d | 2025-12-03 | 60 | 79 | 5 | 5 | 1 | 136 |
-| last720d | 2024-12-08 | 80 | 107 | 5 | 18 | 1 | 295 |
+| 30d | 2026-10-30 | 7 | 30 | 4 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 13 | 56 | 5 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 18 | 61 | 5 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 32 | 75 | 5 | 3 | 1 | 0 |
+| 360d | 2025-12-04 | 60 | 79 | 5 | 5 | 1 | 0 |
+| last720d | 2024-12-09 | 80 | 107 | 5 | 18 | 1 | 295 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for awsesh lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:35:41Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:17:57Z._
