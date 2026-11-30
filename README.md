@@ -41,18 +41,18 @@ Total: **29,474** lines of code across **195** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 107 · **Open PRs**: 5 · **Closed issues**: 18 · **Open issues**: 1 · **Commits**: 295
+- **Releases**: 80 · **Merged PRs**: 107 · **Open PRs**: 6 · **Closed issues**: 18 · **Open issues**: 1 · **Commits**: 295
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 30 | 4 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 13 | 56 | 5 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 18 | 61 | 5 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 32 | 75 | 5 | 3 | 1 | 0 |
-| 360d | 2025-12-04 | 60 | 79 | 5 | 5 | 1 | 0 |
-| last720d | 2024-12-09 | 80 | 107 | 5 | 18 | 1 | 295 |
+| 30d | 2026-10-31 | 6 | 30 | 5 | 0 | 0 | 25 |
+| last60d | 2026-10-01 | 13 | 56 | 6 | 0 | 0 | 66 |
+| 90d | 2026-09-01 | 18 | 61 | 6 | 0 | 0 | 103 |
+| last180d | 2026-06-03 | 32 | 75 | 6 | 3 | 1 | 125 |
+| 360d | 2025-12-05 | 60 | 79 | 6 | 5 | 1 | 136 |
+| last720d | 2024-12-10 | 80 | 107 | 6 | 18 | 1 | 295 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for awsesh lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:17:57Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:08:10Z._
