@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 46923496,
       "digest": "sha256:81dc84045ef182dd01561156149e5c92b8a585e130f9af18242b57656a176051",
-      "download_count": 7,
+      "download_count": 14,
       "created_at": "2026-12-02T12:57:56Z",
       "updated_at": "2026-12-02T12:57:58Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-darwin-arm64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 53198362,
       "digest": "sha256:29c22f41168fb1745076974c8fbd60a7e50e20093d7ae86099cb0285ae721a18",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-02T12:57:59Z",
       "updated_at": "2026-12-02T12:58:03Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-desktop-darwin-arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 57845575,
       "digest": "sha256:1fff3bedbb448f69dd44dd9ae3c04e2ade93ef7346a263fff92e01d5771c5c91",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-02T12:57:53Z",
       "updated_at": "2026-12-02T12:57:55Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 58178748,
       "digest": "sha256:07ac412b280bca0adbfb05d24486029e57fc8168f4596adafd86a2dc7cfc27e2",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-02T12:57:56Z",
       "updated_at": "2026-12-02T12:58:00Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-x64-baseline-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 58254703,
       "digest": "sha256:22a7f904c0d1f740ca1638201e992becab740f605e4c5c5e3b8cefac5536bcc1",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-02T12:57:53Z",
       "updated_at": "2026-12-02T12:57:56Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-x64.tar.gz"
