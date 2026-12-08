@@ -14,12 +14,12 @@ x install awsesh
 
 ## 代码洞察
 
-合计: **33,372** 行代码（覆盖前 5 种语言、共 **202** 个文件）。
+合计: **33,435** 行代码（覆盖前 5 种语言、共 **203** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 10,058 | 153 | 1,177 | 96 |
-| Rust | 9,056 | 5 | 265 | 9 |
+| TypeScript | 10,067 | 153 | 1,178 | 97 |
+| Rust | 9,110 | 5 | 270 | 9 |
 | Json | 7,210 | 0 | 7 | 47 |
 | Tsx | 6,973 | 19 | 675 | 47 |
 | Toml | 41 | 0 | 10 | 3 |
@@ -31,8 +31,8 @@ x install awsesh
 
 ## 发布
 
-- **最新版本**: `v1.6.1` (2026-12-02)
-- **最近提交**: 2026-12-02
+- **最新版本**: `v1.6.2` (2026-12-07)
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 16 个
 
 ## 流行度
@@ -41,39 +41,39 @@ x install awsesh
 
 ## 累计统计
 
-- **发布数**: 82 · **已合并 PR**: 113 · **开放 PR**: 11 · **已关闭 issue**: 18 · **开放 issue**: 1 · **提交数**: 301
+- **发布数**: 83 · **已合并 PR**: 119 · **开放 PR**: 5 · **已关闭 issue**: 18 · **开放 issue**: 1 · **提交数**: 307
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 6 | 30 | 10 | 0 | 0 | 26 |
-| last60d | 2026-10-08 | 13 | 48 | 11 | 0 | 0 | 50 |
-| 90d | 2026-09-08 | 17 | 65 | 11 | 0 | 0 | 106 |
-| last180d | 2026-06-10 | 33 | 81 | 11 | 1 | 1 | 122 |
-| 360d | 2025-12-12 | 62 | 85 | 11 | 5 | 1 | 141 |
-| last720d | 2024-12-17 | 82 | 113 | 11 | 18 | 1 | 301 |
+| 30d | 2026-11-08 | 7 | 36 | 4 | 0 | 0 | 32 |
+| last60d | 2026-10-09 | 13 | 53 | 5 | 0 | 0 | 56 |
+| 90d | 2026-09-09 | 18 | 71 | 5 | 0 | 0 | 112 |
+| last180d | 2026-06-11 | 34 | 87 | 5 | 1 | 1 | 128 |
+| 360d | 2025-12-13 | 63 | 91 | 5 | 5 | 1 | 147 |
+| last720d | 2024-12-18 | 83 | 119 | 5 | 18 | 1 | 307 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [awsesh-core-1.6.1.tgz](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-core-1.6.1.tgz) | 194.5 KiB | `native/unknown` |
-| [awsesh-darwin-arm64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-darwin-arm64.zip) | 44.7 MiB | `native/darwin/arm64` |
-| [awsesh-darwin-x64-baseline.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-darwin-x64-baseline.zip) | 47.5 MiB | `native/darwin/x64` |
-| [awsesh-darwin-x64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-darwin-x64.zip) | 47.5 MiB | `native/darwin/x64` |
-| [awsesh-desktop-darwin-arm64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-desktop-darwin-arm64.zip) | 50.7 MiB | `native/darwin/arm64` |
-| [awsesh-desktop-win32-x64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-desktop-win32-x64.zip) | 113.9 MiB | `native/win/x64` |
-| [awsesh-linux-arm64-musl.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-arm64-musl.tar.gz) | 54.6 MiB | `native/linux/arm64/musl` |
-| [awsesh-linux-arm64.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-arm64.tar.gz) | 55.2 MiB | `native/linux/arm64` |
-| [awsesh-linux-x64-baseline-musl.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-x64-baseline-musl.tar.gz) | 55.5 MiB | `native/unknown` |
-| [awsesh-linux-x64-baseline.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-x64-baseline.tar.gz) | 55.6 MiB | `native/unknown` |
-| [awsesh-linux-x64-musl.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-x64-musl.tar.gz) | 55.5 MiB | `native/unknown` |
-| [awsesh-linux-x64.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-linux-x64.tar.gz) | 55.6 MiB | `native/unknown` |
-| [awsesh-windows-x64-baseline.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-windows-x64-baseline.zip) | 58.6 MiB | `native/win/x64` |
-| [awsesh-windows-x64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/awsesh-windows-x64.zip) | 58.6 MiB | `native/win/x64` |
-| [release.json](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/release.json) | 123 B | `other` |
-| [SHA256SUMS](https://github.com/elva-labs/awsesh/releases/download/v1.6.1/SHA256SUMS) | 1.4 KiB | `other` |
+| [awsesh-core-1.6.2.tgz](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-core-1.6.2.tgz) | 194.5 KiB | `native/unknown` |
+| [awsesh-darwin-arm64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-darwin-arm64.zip) | 44.8 MiB | `native/darwin/arm64` |
+| [awsesh-darwin-x64-baseline.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-darwin-x64-baseline.zip) | 47.5 MiB | `native/darwin/x64` |
+| [awsesh-darwin-x64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-darwin-x64.zip) | 47.5 MiB | `native/darwin/x64` |
+| [awsesh-desktop-darwin-arm64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-desktop-darwin-arm64.zip) | 50.7 MiB | `native/darwin/arm64` |
+| [awsesh-desktop-win32-x64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-desktop-win32-x64.zip) | 113.8 MiB | `native/win/x64` |
+| [awsesh-linux-arm64-musl.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-arm64-musl.tar.gz) | 54.6 MiB | `native/linux/arm64/musl` |
+| [awsesh-linux-arm64.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-arm64.tar.gz) | 55.2 MiB | `native/linux/arm64` |
+| [awsesh-linux-x64-baseline-musl.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-x64-baseline-musl.tar.gz) | 55.5 MiB | `native/unknown` |
+| [awsesh-linux-x64-baseline.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-x64-baseline.tar.gz) | 55.6 MiB | `native/unknown` |
+| [awsesh-linux-x64-musl.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-x64-musl.tar.gz) | 55.5 MiB | `native/unknown` |
+| [awsesh-linux-x64.tar.gz](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-x64.tar.gz) | 55.6 MiB | `native/unknown` |
+| [awsesh-windows-x64-baseline.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-windows-x64-baseline.zip) | 58.6 MiB | `native/win/x64` |
+| [awsesh-windows-x64.zip](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-windows-x64.zip) | 58.6 MiB | `native/win/x64` |
+| [release.json](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/release.json) | 123 B | `other` |
+| [SHA256SUMS](https://github.com/elva-labs/awsesh/releases/download/v1.6.2/SHA256SUMS) | 1.4 KiB | `other` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ awsesh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T09:29:00Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:31:52Z._
