@@ -14,12 +14,12 @@ x install awsesh
 
 ## Code insight
 
-Total: **33,435** lines of code across **203** files in the top 5 languages.
+Total: **34,422** lines of code across **206** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 10,067 | 153 | 1,178 | 97 |
-| Rust | 9,110 | 5 | 270 | 9 |
+| TypeScript | 10,591 | 180 | 1,218 | 99 |
+| Rust | 9,573 | 5 | 302 | 10 |
 | Json | 7,210 | 0 | 7 | 47 |
 | Tsx | 6,973 | 19 | 675 | 47 |
 | Toml | 41 | 0 | 10 | 3 |
@@ -32,7 +32,7 @@ Total: **33,435** lines of code across **203** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.2` (2026-12-07)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 - **Assets in release**: 16
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **33,435** lines of code across **203** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 119 · **Open PRs**: 5 · **Closed issues**: 18 · **Open issues**: 1 · **Commits**: 307
+- **Releases**: 83 · **Merged PRs**: 120 · **Open PRs**: 5 · **Closed issues**: 18 · **Open issues**: 1 · **Commits**: 308
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 7 | 36 | 4 | 0 | 0 | 32 |
-| last60d | 2026-10-09 | 13 | 53 | 5 | 0 | 0 | 56 |
-| 90d | 2026-09-09 | 18 | 71 | 5 | 0 | 0 | 112 |
-| last180d | 2026-06-11 | 34 | 87 | 5 | 1 | 1 | 128 |
-| 360d | 2025-12-13 | 63 | 91 | 5 | 5 | 1 | 147 |
-| last720d | 2024-12-18 | 83 | 119 | 5 | 18 | 1 | 307 |
+| 30d | 2026-11-09 | 7 | 37 | 4 | 0 | 0 | 33 |
+| last60d | 2026-10-10 | 13 | 54 | 5 | 0 | 0 | 57 |
+| 90d | 2026-09-10 | 18 | 72 | 5 | 0 | 0 | 113 |
+| last180d | 2026-06-12 | 34 | 85 | 5 | 1 | 1 | 129 |
+| 360d | 2025-12-14 | 63 | 92 | 5 | 5 | 1 | 148 |
+| last720d | 2024-12-19 | 83 | 120 | 5 | 18 | 1 | 308 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for awsesh lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:31:51Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:52:09Z._
