@@ -14,14 +14,14 @@ x install awsesh
 
 ## Code insight
 
-Total: **46,369** lines of code across **208** files in the top 5 languages.
+Total: **47,863** lines of code across **210** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 33,188 | 31 | 1,697 | 94 |
-| Json | 7,151 | 0 | 7 | 46 |
-| TypeScript | 5,510 | 49 | 564 | 51 |
-| Toml | 276 | 1 | 31 | 16 |
+| Rust | 33,880 | 31 | 1,737 | 95 |
+| Json | 7,153 | 0 | 7 | 46 |
+| TypeScript | 6,311 | 50 | 630 | 52 |
+| Toml | 275 | 1 | 31 | 16 |
 | PowerShell | 96 | 3 | 0 | 1 |
 
 ## Source
@@ -31,8 +31,8 @@ Total: **46,369** lines of code across **208** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.7.0-beta.2` (2026-12-07)
-- **Last commit**: 2026-12-10
+- **Latest**: `v1.7.0-beta.3` (2026-12-07)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 16
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **46,369** lines of code across **208** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 134 · **Open PRs**: 7 · **Closed issues**: 18 · **Open issues**: 1 · **Commits**: 322
+- **Releases**: 85 · **Merged PRs**: 140 · **Open PRs**: 4 · **Closed issues**: 18 · **Open issues**: 1 · **Commits**: 328
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 8 | 50 | 5 | 0 | 0 | 47 |
-| last60d | 2026-10-12 | 14 | 66 | 6 | 0 | 0 | 71 |
-| 90d | 2026-09-12 | 19 | 86 | 7 | 0 | 0 | 127 |
-| last180d | 2026-06-14 | 32 | 99 | 7 | 1 | 1 | 143 |
-| 360d | 2025-12-16 | 64 | 106 | 7 | 5 | 1 | 162 |
-| last720d | 2024-12-21 | 84 | 134 | 7 | 18 | 1 | 322 |
+| 30d | 2026-11-12 | 9 | 53 | 2 | 0 | 0 | 53 |
+| last60d | 2026-10-13 | 14 | 70 | 3 | 0 | 0 | 77 |
+| 90d | 2026-09-13 | 20 | 92 | 4 | 0 | 0 | 133 |
+| last180d | 2026-06-15 | 33 | 102 | 4 | 1 | 1 | 149 |
+| 360d | 2025-12-17 | 65 | 112 | 4 | 5 | 1 | 168 |
+| last720d | 2024-12-22 | 85 | 140 | 4 | 18 | 1 | 328 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for awsesh lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:12:47Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:39:01Z._
