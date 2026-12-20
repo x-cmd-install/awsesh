@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 53200509,
       "digest": "sha256:f46d0725ea3bf37bee785e36ead353fe4954edf360e57ee55eec99e4ca04276f",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-07T11:39:05Z",
       "updated_at": "2026-12-07T11:39:07Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-desktop-darwin-arm64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 58180018,
       "digest": "sha256:bcdd01ed7a938dbb1e8397ceca90ca79abfc4e182ff88a1596c1c99059b590c7",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-12-07T11:39:01Z",
       "updated_at": "2026-12-07T11:39:04Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-x64-baseline-musl.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 58180031,
       "digest": "sha256:c619aa9eb1aee2fb2739a8e1a73bfe1f2d4558019717ac60b21f9def6e22ca77",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-07T11:38:58Z",
       "updated_at": "2026-12-07T11:39:01Z",
       "browser_download_url": "https://github.com/elva-labs/awsesh/releases/download/v1.6.2/awsesh-linux-x64-musl.tar.gz"
